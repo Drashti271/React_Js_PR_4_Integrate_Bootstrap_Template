@@ -1,16 +1,109 @@
-# React + Vite
+# React JS PR 4 – Bootstrap Integration (Vite)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is a **React.js application built with Vite** where a **Bootstrap template** is integrated properly.
+The Bootstrap assets (CSS, JS, vendor files) are placed inside the **public/assets** folder.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 📁 Project Structure
 
-## React Compiler
+```
+REACT JS PR 4 INTEGRATE BOOTSTRAP
+│
+├── node_modules/
+├── public/
+│   ├── assets/
+│   │   ├── css/
+│   │   ├── img/
+│   │   ├── js/
+│   │   ├── scss/
+│   │   └── vendor/
+│   └── vite.svg
+│
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── App.jsx
+│   └── main.jsx
+│
+├── .gitignore
+├── eslint.config.js
+├── index.html
+├── package.json
+├── README.md
+├── vite.config.js
+└── yarn.lock
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🚀 Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React JS
+- Vite
+- Bootstrap 5
+- HTML5
+- CSS3
+- JavaScript
+
+---
+
+## ⚙️ How Bootstrap is Integrated
+
+Bootstrap files are placed in:
+```
+public/assets/
+```
+and linked directly in **index.html**.
+
+### Example:
+```html
+<!-- Bootstrap CSS -->
+<link rel="stylesheet" href="/assets/css/bootstrap.min.css" />
+
+<!-- Bootstrap JS -->
+<script src="/assets/js/bootstrap.bundle.min.js"></script>
+```
+
+---
+
+## ▶️ How to Run the Project
+
+### 1️⃣ Install dependencies
+```bash
+npm install
+```
+or
+```bash
+yarn
+```
+
+### 2️⃣ Start development server
+```bash
+npm run dev
+```
+or
+```bash
+yarn dev
+```
+
+### 3️⃣ Open in browser
+```
+http://localhost:5173
+```
+
+---
+
+## 📌 Notes
+
+- Do **not import Bootstrap CSS/JS inside App.jsx** if using it from `public`.
+- All static files inside `public` can be accessed directly using `/assets/...`.
+- Best practice for integrating ready-made Bootstrap templates with React.
+
+---
+
+## ✨ Author
+
+**Drashti Bilimoria**
+
+---
